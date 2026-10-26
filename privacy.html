@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How Bible Streak Quiz handles account information, Scripture reading and quiz progress, question reports, and administrator Gmail authorization.">
+  <title>Privacy policy — Bible Streak Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/app-icon.png" type="image/png">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell">
+    <header>
+      <a class="brand" href="index.html"><img src="assets/app-icon.png" alt="" width="52" height="52">Bible Streak Quiz</a>
+      <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="privacy.html" aria-current="page">Privacy</a><a href="terms.html">Terms</a><a href="index.html#contact">Contact</a></nav>
+    </header>
+    <main id="main" class="reading">
+      <p class="eyebrow">Your information</p>
+      <h1>Privacy policy</h1>
+      <p class="meta">Effective 26 October 2026.</p>
+      <p>Bible Streak Quiz (BibleStreakQuiz) is a free, noncommercial Scripture reading and quiz app maintained by Star Mambwe. This policy describes the information used to provide the app and handle question reports.</p>
+      <nav class="contents" aria-label="Privacy policy contents"><strong>On this page</strong><ul><li><a href="#information">Information the app uses</a></li><li><a href="#reports">Question reports</a></li><li><a href="#google">Administrator Google email connection</a></li><li><a href="#providers">Service providers and device storage</a></li><li><a href="#choices">Retention, deletion, and your choices</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+      <section id="information">
+        <h2>Information the app uses</h2>
+        <ul>
+          <li><strong>Account information.</strong> A guest receives an anonymous account identifier so progress can be saved. A guest account is not the same as using the app without data being stored. If you register, the app also uses your email address and authentication information.</li>
+          <li><strong>Profile and preferences.</strong> Information you choose to provide can include a display name, bio, avatar link, pinned verse, preferred Bible translation, timezone, and reminder preferences.</li>
+          <li><strong>Reading and practice activity.</strong> The app saves reading completions, activity dates and times, quiz sessions, submitted answers, scores, review progress, streaks, and activity history.</li>
+          <li><strong>Work kept on your device.</strong> The app stores settings, tutorial progress, cached Bible content, unfinished quiz answers, reading updates waiting to sync, and question-report drafts and receipts.</li>
+        </ul>
+        <p>This information supports account access, saved progress, reading and practice features, offline use, and correction of reported questions.</p>
+      </section>
+      <section id="reports">
+        <h2>Question reports</h2>
+        <p>When you report a question, the app saves your feedback, account identifier, question and session identifiers, a copy of the question and its answer information, the submission time, and review and notification statuses. Avoid including passwords or other sensitive personal details in report text.</p>
+        <p>Reports are private backend records. Authorized maintainers review them to investigate and improve quiz content. When email notifications are enabled, a copy of the report details is sent to the administrator at <a href="mailto:starmambwe@gmail.com">starmambwe@gmail.com</a>.</p>
+        <p>A report is saved independently of email delivery. A saved-report confirmation means the app received the report; it does not confirm delivery to an email inbox.</p>
+      </section>
+      <section id="google">
+        <h2>Administrator Google email connection</h2>
+        <p>Only the administrator connects a Google account for report notifications. People taking quizzes do not need to connect Gmail, open an email app, or send reports manually.</p>
+        <p>The integration requests only the Google Gmail permission <code>gmail.send</code>. It uses this permission to send report-notification messages from and to <strong>starmambwe@gmail.com</strong>. It does not request permission to read the mailbox, list existing messages, access contacts, or delete mail.</p>
+        <p>Notification messages contain the report identifier, submission time, submitting profile identifier, feedback, and the question snapshot, including answer information and available Scripture references. This information is used to review reported questions.</p>
+        <p>Google OAuth client credentials and refresh tokens are stored as server-side Supabase secrets. They are not embedded in the mobile or web application and are not shared with quiz users. The authorization is used only for these administrator notifications, not advertising or training general-purpose AI models.</p>
+        <p>The administrator can revoke this connection in <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revoking access stops future authorized sending; it does not remove already-sent messages or delete saved app reports.</p>
+        <p>Use and transfer of information received from Google APIs must follow the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+      </section>
+      <section id="providers">
+        <h2>Service providers and device storage</h2>
+        <p><strong>Supabase</strong> provides authentication and backend data storage. <strong>YouVersion</strong> supplies Bible content and catalogue services. <strong>Google</strong> provides the administrator’s Gmail authorization and notification delivery when configured. These services process information needed to provide their features and may keep operational or security logs.</p>
+        <p>Native authentication sessions use the device’s secure storage. The web version uses browser storage. Other settings, caches, drafts, and synchronization queues are held in local app or browser storage. Shared-device users should manage account access and device security accordingly.</p>
+        <p>The app has no advertising, payment, subscription, or behavioral-analytics integration. The informational website does not use tracking scripts or sign-in forms. GitHub Pages hosts these information pages. GitHub logs visitors’ IP addresses for security purposes; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+      </section>
+      <section id="choices">
+        <h2>Retention, deletion, and your choices</h2>
+        <p>Account, activity, and report records are kept to provide progress and review reported questions. There is no general automatic deletion deadline for these records.</p>
+        <p>In the app, open <strong>You → Account → Delete account</strong>, or <strong>Delete guest journey</strong> for a guest identity. This removes that app account and its associated profile, activity, and report records, and clears associated local data where the app can do so. Progress independently copied to another account remains with that account. Deleting the app account does not delete a separate YouVersion or Google account.</p>
+        <p>Already-sent report emails are separate copies in the administrator’s mailbox. Contact the administrator to request removal of those copies or to ask about access, correction, or deletion of your information. Service-provider backups and security records follow the providers’ own retention processes.</p>
+        <p>You can also clear local app or browser data, but doing so alone does not delete records already saved to the backend and may make an unregistered guest journey inaccessible.</p>
+        <p>If you are a parent or guardian with a question about a child’s use of the app or information submitted through it, contact the administrator.</p>
+      </section>
+      <section id="contact">
+        <h2>Contact and policy changes</h2>
+        <p>For privacy questions or requests, contact Star Mambwe at <a href="mailto:starmambwe@gmail.com">starmambwe@gmail.com</a>. Include enough information to identify the relevant app account or report, but do not send your password or authentication tokens.</p>
+        <p>This policy should be updated when the app’s data practices change. The published version will display its effective or updated date.</p>
+      </section>
+    </main>
+    <footer><div class="footer-row"><p>Bible Streak Quiz · Free and noncommercial</p><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="terms.html">Terms of use</a><a href="mailto:starmambwe@gmail.com">Contact</a></nav></div></footer>
+  </div>
+</body>
+</html>

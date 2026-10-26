@@ -1,0 +1,71 @@
+:root {
+  color-scheme: light;
+  --paper: #f8f3e8;
+  --card: #fffdf7;
+  --ink: #30261e;
+  --muted: #665a4d;
+  --line: #d9cfbd;
+  --teal: #12685f;
+  --teal-light: #e7f0e9;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 18px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+a { color: var(--teal); text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 3px solid var(--teal); outline-offset: 5px; border-radius: 2px; }
+.skip-link { position: absolute; z-index: 2; left: 1rem; top: -6rem; padding: .65rem 1rem; background: var(--card); }
+.skip-link:focus { top: 1rem; }
+.draft { margin: 0; padding: .65rem 1.25rem; background: #efe1bf; color: #4b3a1c; text-align: center; font-size: .85rem; }
+.shell { width: min(100% - 2.5rem, 1080px); margin: 0 auto; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.4rem; border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: .7rem; color: var(--ink); font-weight: 750; text-decoration: none; line-height: 1.2; }
+.brand img { width: 52px; height: 52px; border-radius: 12px; object-fit: contain; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; font-size: .92rem; }
+nav a[aria-current="page"] { color: var(--ink); font-weight: 700; }
+main { padding-block: 3.8rem; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) 240px; align-items: center; gap: 3rem; padding-bottom: 3rem; }
+.eyebrow { margin: 0 0 .7rem; color: var(--teal); font-size: .78rem; text-transform: uppercase; font-weight: 750; letter-spacing: .13em; }
+h1, h2, h3 { line-height: 1.18; letter-spacing: -.025em; }
+h1 { margin: 0 0 1.25rem; font-size: clamp(2.1rem, 5vw, 3.6rem); font-weight: 750; }
+h2 { margin: 2.5rem 0 .8rem; font-size: 1.5rem; }
+h3 { margin: 0 0 .7rem; font-size: 1.15rem; }
+p { margin: 0 0 1.1rem; }
+.lead { max-width: 60ch; color: var(--muted); font-size: 1.1rem; }
+.hero-logo { width: 100%; height: auto; object-fit: contain; border-radius: 32px; }
+.label { display: inline-block; padding: .3rem .8rem; border: 1px solid #b5d2c5; border-radius: 100px; background: var(--teal-light); color: #17584f; font-size: .86rem; font-weight: 650; }
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
+.panel { padding: 1.5rem; background: var(--card); border: 1px solid var(--line); border-radius: 16px; }
+.panel p:last-child { margin-bottom: 0; }
+.feature-number { display: block; margin-bottom: .8rem; color: var(--teal); font-size: .8rem; font-weight: 750; letter-spacing: .1em; }
+.callout { margin-top: 2rem; padding: 1.6rem 1.8rem; border-left: 4px solid var(--teal); background: var(--teal-light); }
+.callout h2 { margin-top: 0; }
+.reading { max-width: 760px; }
+.reading h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.reading ul { padding-left: 1.5rem; }
+.reading li { margin-block: .4rem; }
+.meta { margin-bottom: 2rem; color: var(--muted); font-size: .88rem; }
+.contents { padding: 1rem 1.3rem; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.contents ul { margin-bottom: 0; }
+.fine { color: var(--muted); font-size: .88rem; }
+footer { padding-block: 1.8rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
+.footer-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+footer p { margin-bottom: .5rem; }
+footer nav { font-size: inherit; }
+@media (max-width: 700px) {
+  body { font-size: 17px; }
+  header { align-items: flex-start; flex-direction: column; }
+  nav { gap: .6rem 1.2rem; }
+  main { padding-block: 2.5rem; }
+  .hero { grid-template-columns: 1fr; gap: 1.5rem; }
+  .hero-logo { grid-row: 1; width: 130px; border-radius: 22px; }
+  .features { grid-template-columns: 1fr; }
+  .shell { width: min(100% - 2rem, 1080px); }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media print {
+  body { background: white; color: black; font-size: 11pt; }
+  header, footer, .contents, .skip-link { display: none; }
+  main { padding-top: 1rem; }
+  .reading { max-width: none; }
+}
