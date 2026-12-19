@@ -6,32 +6,113 @@
   <meta name="description" content="Bible Streak Quiz encourages consistent Scripture reading and Bible learning through free reading and quiz practice.">
   <title>Bible Streak Quiz — Read, practise, grow</title>
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" href="assets/app-icon.png" type="image/png">
+  <link rel="icon" href="assets/path.png" type="image/png">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="shell">
     <header>
       <a class="brand" href="index.html"><img src="assets/app-icon.png" alt="" width="52" height="52">Bible Streak Quiz</a>
-      <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#contact">Contact</a></nav>
+      <nav aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="#guides">Guides</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#contact">Contact</a></nav>
     </header>
     <main id="main">
       <section class="hero" aria-labelledby="welcome-title">
+        <div class="intro">
+          <p class="eyebrow">A daily Scripture companion</p>
+          <h1 id="welcome-title">A little time<br>in the <em>Word.</em></h1>
+          <p class="lead">Read a passage. Try a question. Watch your garden grow, one quiet moment at a time.</p>
+          <div class="actions"><a class="primary" href="https://biblestreakquiz.expo.app/read">Open the app <span aria-hidden="true">→</span></a><a href="#practice">Try a question</a></div>
+          <p class="fine">Free to use · No ads or subscriptions</p>
+        </div>
         <div>
-          <p class="eyebrow">BibleStreakQuiz</p>
-          <h1 id="welcome-title">Make time for Scripture.<br>Keep learning.</h1>
-          <p class="lead">Bible Streak Quiz helps you read Scripture consistently, practise your Bible knowledge, and follow your progress at your own pace.</p>
-          <span class="label">Completely free · Noncommercial</span>
+          <article class="verse" aria-label="Sample reading">
+            <div class="source"><strong>Psalm 23:2</strong> World English Bible</div>
+            <blockquote>He makes me lie down in green pastures. He leads me beside still waters.</blockquote>
+            <img src="assets/journey-light.jpg" width="1024" height="512" alt="">
+          </article>
+          <div class="choices" hidden aria-label="Preview a colour theme" role="group">
+            <button data-mood="path" aria-pressed="true"><img src="assets/path.png" alt="" width="26" height="26">Sunlit Path</button>
+            <button data-mood="quiet" aria-pressed="false"><img src="assets/quiet.png" alt="" width="26" height="26">Quiet Sanctuary</button>
+            <button data-mood="worship" aria-pressed="false"><img src="assets/worship.png" alt="" width="26" height="26">Modern Worship</button>
+          </div>
+          <div class="choices lighting" hidden role="group" aria-label="Preview light or dark colours">
+            <button data-scheme="light" aria-pressed="true">Light</button>
+            <button data-scheme="dark" aria-pressed="false">Dark</button>
+          </div>
         </div>
-        <img class="hero-logo" src="assets/app-icon.png" alt="Bible Streak Quiz app logo" width="240" height="240">
       </section>
-      <section aria-labelledby="app-title">
-        <h2 id="app-title">A simple rhythm for reading and practice</h2>
-        <div class="features">
-          <article class="panel"><span class="feature-number">01 / READ</span><h3>Read Scripture</h3><p>Choose your Bible reading, return to saved passages, and mark your daily reading complete.</p></article>
-          <article class="panel"><span class="feature-number">02 / PRACTICE</span><h3>Test your knowledge</h3><p>Try Bible quizzes, review your answers, and report a question when something needs attention.</p></article>
-          <article class="panel"><span class="feature-number">03 / PROGRESS</span><h3>See your journey</h3><p>Follow reading completions and quiz activity. Your reading streak and quiz results are recorded separately.</p></article>
+      <section id="practice" class="sample" aria-labelledby="question">
+        <div>
+          <p class="eyebrow">A little practice · Psalm 23</p>
+          <h2 id="question">What comes just after the green pastures?</h2>
+          <p>Try this here as often as you like. Your answers stay on this page and earn no credit.</p>
         </div>
+        <div>
+          <div class="answers" role="group" aria-labelledby="question" hidden>
+            <button><b>A</b> A table</button>
+            <button><b>B</b> Still waters</button>
+            <button><b>C</b> An overflowing cup</button>
+          </div>
+          <p id="feedback" role="status"></p>
+          <details id="solution"><summary>Show the answer</summary>Still waters. Both the table and the cup come later in verse 5.</details>
+        </div>
+      </section>
+      <section class="practice-guide" aria-labelledby="activities">
+        <h2 id="activities">Four ways to practise</h2>
+        <div class="rounds">
+          <article>
+            <img src="assets/practice-daily.svg" width="120" height="80" alt="" loading="lazy">
+            <h3>Daily practice</h3>
+            <p>Start with three questions. If you take a break, come back to the same round.</p>
+          </article>
+          <article>
+            <img src="assets/practice-explore.svg" width="120" height="80" alt="" loading="lazy">
+            <h3>Quick play</h3>
+            <p>Try a short round just for curiosity. It leaves your streak unchanged.</p>
+          </article>
+          <article>
+            <img src="assets/practice-weekly.svg" width="120" height="80" alt="" loading="lazy">
+            <h3>Weekly challenge</h3>
+            <p>Revisit the week in seven questions. Six correct answers earn weekly mastery.</p>
+          </article>
+          <article>
+            <img src="assets/practice-review.svg" width="120" height="80" alt="" loading="lazy">
+            <h3>Review</h3>
+            <p>Return to questions when they’re due. If you’re caught up, look for your next review date.</p>
+          </article>
+        </div>
+      </section>
+      <section id="garden">
+        <img class="sprig" src="assets/garden-sprout.svg" alt="A young olive sprout beside a winding path" width="360" height="200">
+        <p class="eyebrow">Your garden</p>
+        <h2>There’s room to grow at your own pace.</h2>
+        <p>Each completed reading helps your olive tree grow. Missed days never take away a leaf. Your tree grows at 1, 7, 30, 50, 100 and 365 completed readings.</p>
+        <div class="choices stages" hidden role="group" aria-label="Preview garden growth">
+          <button data-stage="0" aria-pressed="true">First reading</button>
+          <button data-stage="1" aria-pressed="false">30 readings</button>
+          <button data-stage="2" aria-pressed="false">365 readings</button>
+        </div>
+        <p id="stage" role="status"></p>
+        <div class="features">
+          <article class="panel"><img src="assets/garden-weaver.svg" alt="" width="360" height="200" loading="lazy"><h3>Golden weaver</h3><p>A bright little builder gathers twigs for a nest among the branches.</p></article>
+          <article class="panel"><img src="assets/garden-lamb.svg" alt="" width="360" height="200" loading="lazy"><h3>Lamb</h3><p>A gentle friend follows the path and settles in the shade.</p></article>
+          <article class="panel"><img src="assets/garden-dove.svg" alt="" width="360" height="200" loading="lazy"><h3>Dove</h3><p>A quiet visitor glides over the garden with an olive branch.</p></article>
+        </div>
+      </section>
+      <section id="guides">
+        <img src="assets/first-pages.png" width="108" height="108" alt="">
+        <p class="eyebrow">Field guide</p>
+        <h2>Find your way around</h2>
+        <details><summary>Read and explore Scripture</summary><p>In Read, select the translation above today’s passage. Choose Open chapter when available for the surrounding verses. Use Mark today’s reading complete to record your day. Browsing and sharing leave your streak unchanged.</p></details>
+        <details><summary>Practice and review</summary><p>Open <a href="https://biblestreakquiz.expo.app/practice">Practice</a> for a daily round, Quick play or the Weekly challenge. Review the explanation and evidence after submitting. Use Report question if something looks wrong.</p></details>
+        <details><summary>Adventure and Quiz Arena</summary><p>Explore the story map in Adventure. For a friendly match, prepare an Arena pack online, start a host on a supported device, then join over the same local Wi-Fi. Arena scores are just for that match.</p></details>
+        <details><summary>Journal and backups</summary>
+          <p>Open Garden and choose Journal to write a prayer, a reflection or something you are grateful for. Drafts stay on this device. You can add up to five photos and five minutes of audio per entry.</p>
+          <p>Guest notebooks stay on this device. After registration, choose Set up sync to sync saved writing. With account recovery, privileged service operators can access synced writing. With private-key recovery, keep your key safe. If you lose it and every trusted device, support cannot recover your writing.</p>
+          <p>Photos and recordings stay on the original device. Before clearing storage, choose Export journal, keep the export key separately and choose Save encrypted copy. Open the downloaded HTML file in a browser, enter the export key and choose Open offline. Choose Lock journal when you finish reading.</p>
+        </details>
+        <details><summary>Appearance and accessibility</summary><p>In Garden, open Settings and Appearance to change the theme, reduce motion or choose minimal artwork. In Visual style, preview the three colour palettes and matching icons. In the Bible reader, tap Aa for a live preview of type size, spacing and page colour. Choose background sound in Sound and touch, then tap Play on Read, Bible or Journal when you want to listen. Use your device’s text size controls for larger type.</p></details>
+        <details><summary>Protect your account</summary><p>Register your guest account before changing devices. If you sign in to a different account, check the journey comparison carefully. Never send passwords, recovery keys or personal journal entries to support.</p></details>
       </section>
       <section class="callout" aria-labelledby="purpose-title">
         <h2 id="purpose-title">Built to support study</h2>
@@ -46,5 +127,6 @@
     </main>
     <footer><div class="footer-row"><p>Bible Streak Quiz · A free Scripture reading and quiz app</p><nav aria-label="Footer navigation"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="mailto:starmambwe@gmail.com">Contact</a></nav></div><p class="fine">Information and support for the Bible Streak Quiz app.</p></footer>
   </div>
+  <script src="preview.js" defer></script>
 </body>
 </html>
