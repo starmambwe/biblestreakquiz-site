@@ -20,7 +20,8 @@ a:hover { text-decoration-thickness: 2px; }
 a:focus-visible { outline: 3px solid var(--teal); outline-offset: 5px; border-radius: 2px; }
 .skip-link { position: absolute; z-index: 2; left: 1rem; top: -6rem; padding: .65rem 1rem; background: var(--card); }
 .skip-link:focus { top: 1rem; }
-.draft { margin: 0; padding: .65rem 1.25rem; background: #efe1bf; color: #4b3a1c; text-align: center; font-size: .85rem; }
+.release a { color: inherit; font-weight: 700; }
+.release { margin: 0; padding: .65rem 1.25rem; background: #efe1bf; color: #4b3a1c; text-align: center; font-size: .85rem; }
 .shell { width: min(100% - 2.5rem, 1080px); margin: 0 auto; }
 header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 1.4rem; border-bottom: 1px solid var(--line); }
 .brand { display: flex; align-items: center; gap: .7rem; color: var(--ink); font-weight: 750; text-decoration: none; line-height: 1.2; }
