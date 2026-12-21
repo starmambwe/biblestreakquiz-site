@@ -19,13 +19,14 @@
     <main id="main" class="reading">
       <p class="eyebrow">Your information</p>
       <h1>Privacy policy</h1>
-      <p class="meta">Effective 26 October 2026.</p>
+      <p class="meta">Updated 21 December 2026.</p>
       <p>Bible Streak Quiz (BibleStreakQuiz) is a free, noncommercial Scripture reading and quiz app maintained by Star Mambwe. This policy describes the information used to provide the app and handle question reports.</p>
       <nav class="contents" aria-label="Privacy policy contents"><strong>On this page</strong><ul><li><a href="#information">Information the app uses</a></li><li><a href="#reports">Question reports</a></li><li><a href="#google">Administrator Google email connection</a></li><li><a href="#providers">Service providers and device storage</a></li><li><a href="#choices">Retention, deletion, and your choices</a></li><li><a href="#contact">Contact</a></li></ul></nav>
       <section id="information">
         <h2>Information the app uses</h2>
         <ul>
           <li><strong>Account information.</strong> A guest receives an anonymous account identifier so progress can be saved. A guest account is not the same as using the app without data being stored. If you register, the app also uses your email address and authentication information.</li>
+          <li id="google-sign-in"><strong>Sign in with Google.</strong> If you choose this option, Google shares your account identifier, email address and basic profile (name and profile picture) with Bible Streak Quiz through Supabase. We use these details to authenticate you and help set up your profile. Supabase may link Google to an existing account with the same verified email address. Signing in gives us no permission to read or send your Gmail messages.</li>
           <li><strong>Profile and preferences.</strong> Information you choose to provide can include a display name, bio, avatar link, pinned verse, preferred Bible translation, timezone, and reminder preferences.</li>
           <li><strong>Reading and practice activity.</strong> The app saves reading completions, activity dates and times, quiz sessions, submitted answers, scores, review progress, streaks, and activity history.</li>
           <li><strong>Garden.</strong> Your growth, companion name and decorations are saved on your device. Garden preferences sync with your registered account.</li>
@@ -46,13 +47,13 @@
         <p>Only the administrator connects a Google account for report notifications. People taking quizzes do not need to connect Gmail, open an email app, or send reports manually.</p>
         <p>The integration requests only the Google Gmail permission <code>gmail.send</code>. It uses this permission to send report-notification messages from and to <strong>starmambwe@gmail.com</strong>. It does not request permission to read the mailbox, list existing messages, access contacts, or delete mail.</p>
         <p>Notification messages contain the report identifier, submission time, submitting profile identifier, feedback, and the question snapshot, including answer information and available Scripture references. This information is used to review reported questions.</p>
-        <p>Google OAuth client credentials and refresh tokens are stored as server-side Supabase secrets. They are not embedded in the mobile or web application and are not shared with quiz users. The authorization is used only for these administrator notifications, not advertising or training general-purpose AI models.</p>
+        <p>Administrator Gmail OAuth client credentials and refresh tokens are stored as server-side Supabase secrets. They are not embedded in the mobile or web application and are not shared with quiz users. The authorization is used only for these administrator notifications, not advertising or training general-purpose AI models.</p>
         <p>The administrator can revoke this connection in <a href="https://myaccount.google.com/connections">Google Account connections</a>. Revoking access stops future authorized sending; it does not remove already-sent messages or delete saved app reports.</p>
         <p>Use and transfer of information received from Google APIs must follow the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
       </section>
       <section id="providers">
         <h2>Service providers and device storage</h2>
-        <p><strong>Supabase</strong> provides authentication and backend data storage. <strong>YouVersion</strong> supplies Bible content and catalogue services. <strong>Google</strong> provides the administrator’s Gmail authorization and notification delivery when configured. These services process information needed to provide their features and may keep operational or security logs.</p>
+        <p><strong>Supabase</strong> provides authentication and backend data storage. <strong>YouVersion</strong> supplies Bible content and catalogue services. <strong>Google</strong> supports optional reader sign-in and provides the administrator’s Gmail authorization and notification delivery when configured. These services process information needed to provide their features and may keep operational or security logs.</p>
         <p>Native authentication sessions use the device’s secure storage. The web version uses browser storage. Other settings, caches, drafts, and synchronization queues are held in local app or browser storage. Shared-device users should manage account access and device security accordingly.</p>
         <p>The app has no advertising, payment, subscription, or behavioral-analytics integration. The informational website does not use tracking scripts or sign-in forms. GitHub Pages hosts these information pages. GitHub logs visitors’ IP addresses for security purposes; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
       </section>
